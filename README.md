@@ -10,10 +10,10 @@ Welcome to the interactive pedagogical sandbox.
 Click the badges below to open the environments directly in Google Colab.
 
 **Lab 1: Hierarchical Memory Architecture**
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MithunKumarSR/NeurIPS-MAS-2026/blob/main/Lab_1_Hierarchical_Memory.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mithunkumarsr/NeurIPS-MAS-2026/blob/main/lab_1_hierarchical_memory.ipynb)
 
 **Lab 2: Dynamic Goal Arbitration**
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MithunKumarSR/NeurIPS-MAS-2026/blob/main/Lab_2_Arbitration.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MithunKumarSR/NeurIPS-MAS-2026/blob/main/lab_2_arbitration.ipynb)
 
 **Lab 3: Rigorous Agent Benchmarking**
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MithunKumarSR/NeurIPS-MAS-2026/blob/main/Lab_3_Evaluation.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MithunKumarSR/NeurIPS-MAS-2026/blob/main/lab_3_evaluation.ipynb)
